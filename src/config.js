@@ -2,6 +2,8 @@
 // Remplacez chaque valeur « [À COMPLÉTER] » par la vôtre.
 export const config = {
   brand: "Romeo Labs",
+  // Adresse complète du site, avec le « / » final. Sert à l'aperçu sur LinkedIn, WhatsApp, Facebook.
+  siteUrl: "https://tentchou.github.io/romeo-labs/",
   whatsappNumber: "237676182454", // chiffres seulement, avec l'indicatif, sans + ni espaces
   email: "romeo.labs@proton.me",
   links: {
