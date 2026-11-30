@@ -6,6 +6,8 @@ export const config = {
   siteUrl: "https://tentchou.github.io/romeo-labs/",
   whatsappNumber: "237676182454", // chiffres seulement, avec l'indicatif, sans + ni espaces
   email: "romeo.labs@proton.me",
+  // Le CV à télécharger, rangé dans le dossier public/. Laissez « [À COMPLÉTER] » pour cacher le bouton.
+  cvFile: "cv-romeo-tentchou.pdf",
   links: {
     youtube: "https://youtube.com/@romeolabs",
     tiktok: "https://www.tiktok.com/@dev.arch",

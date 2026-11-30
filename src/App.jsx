@@ -1,3 +1,4 @@
+import { Career } from './components/Career.jsx'
 import { Channels } from './components/Channels.jsx'
 import { Contact } from './components/Contact.jsx'
 import { Footer } from './components/Footer.jsx'
@@ -6,6 +7,8 @@ import { Hero } from './components/Hero.jsx'
 import { HowItWorks } from './components/HowItWorks.jsx'
 import { Section } from './components/Section.jsx'
 import { Services } from './components/Services.jsx'
+import { Skills } from './components/Skills.jsx'
+import { Work } from './components/Work.jsx'
 import { ProjectWizard } from './features/project-wizard/ProjectWizard.jsx'
 import { useT } from './i18n/LanguageProvider.jsx'
 
@@ -25,6 +28,9 @@ export default function App() {
       <main id="contenu" className="pt-18">
         <Hero />
         <Services />
+        <Work />
+        <Career />
+        <Skills />
         <HowItWorks />
         <Section id="projet" title={t.project.title} intro={t.project.intro}>
           <ProjectWizard />

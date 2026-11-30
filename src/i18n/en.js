@@ -60,6 +60,79 @@ export const en = {
       text: "We agree on the steps, the deadline and the price. Then I get to work.",
     },
   },
+  work: {
+    title: "My work",
+    intro: "Applications designed from start to finish: from understanding the need to going live.",
+    company: "In a company",
+    personal: "Project",
+    team: "Team project",
+    projects: {
+      centralAg: {
+        title: "CENTRAL AG",
+        text: "A system to run companies' general meetings. Used live at the SOCAPALM and SAFACAM meetings, then officially approved.",
+      },
+      finance: {
+        title: "Stock market applications",
+        text: "More than 3 applications for brokerage and asset management firms: accrued interest, dividends, corporate actions.",
+      },
+      veriTicket: {
+        title: "VeriTicket",
+        text: "Event management and ticketing, with QR code ticket checks at the entrance.",
+      },
+      mediFind: {
+        title: "MediFind",
+        text: "A directory of pharmacies and hospitals: on-duty pharmacies, and finding a medicine near you.",
+      },
+      taches: {
+        title: "Taches",
+        text: "Team task management and project tracking.",
+      },
+      debugger: {
+        title: "Le Debugger",
+        text: "A web application built as a team.",
+      },
+    },
+  },
+  career: {
+    title: "My background",
+    intro: "3 years of practice, including 2 years in the finance industry. Currently in the second year of a Master's in cybersecurity.",
+    experienceTitle: "Experience",
+    educationTitle: "Education",
+    now: "today",
+    jobs: {
+      makeitLead: {
+        title: "Software designer-developer and technical project lead",
+        text: "I design the applications, choose the architecture and lead the team, all the way to launch.",
+      },
+      makeitIntern: {
+        title: "Intern, then technical project lead",
+        text: "2 months of intensive training and a 6-month internship. Certificate awarded with highest honours.",
+      },
+    },
+    schools: {
+      master: {
+        title: "Master's in Cybersecurity and Cyberdefence, Application Security track",
+        text: "Second year in progress",
+      },
+      licence: {
+        title: "Bachelor's in Embedded and Intelligent Systems",
+      },
+    },
+    cv: "Download my CV (PDF, in French)",
+  },
+  skills: {
+    title: "My skills",
+    intro: "The tools I use every day.",
+    groups: {
+      design: "Design",
+      backend: "Server",
+      frontend: "Interface",
+      data: "Databases",
+      cloud: "Cloud and deployment",
+      security: "Security",
+      finance: "Capital markets",
+    },
+  },
   project: {
     title: "Describe your project",
     intro: "A few simple questions, one at a time. It takes 2 minutes.",

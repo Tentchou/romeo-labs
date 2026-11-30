@@ -60,6 +60,79 @@ export const fr = {
       text: "Nous fixons les étapes, le délai et le prix. Puis je me mets au travail.",
     },
   },
+  work: {
+    title: "Mes réalisations",
+    intro: "Des applications conçues de A à Z : de l'analyse du besoin à la mise en ligne.",
+    company: "En entreprise",
+    personal: "Projet",
+    team: "Projet d'équipe",
+    projects: {
+      centralAg: {
+        title: "CENTRAL AG",
+        text: "Un système pour gérer les assemblées générales d'entreprise. Utilisé en conditions réelles lors des assemblées de SOCAPALM et SAFACAM, puis validé officiellement.",
+      },
+      finance: {
+        title: "Applications pour la bourse",
+        text: "Plus de 3 applications pour des sociétés de bourse et de gestion d'actifs : calcul des coupons courus, dividendes, opérations sur le capital.",
+      },
+      veriTicket: {
+        title: "VeriTicket",
+        text: "Gestion d'événements et billetterie, avec contrôle des billets par QR code à l'entrée.",
+      },
+      mediFind: {
+        title: "MediFind",
+        text: "Annuaire des pharmacies et des hôpitaux : pharmacies de garde, et recherche d'un médicament près de chez vous.",
+      },
+      taches: {
+        title: "Taches",
+        text: "Gestion des tâches en équipe et suivi de projet.",
+      },
+      debugger: {
+        title: "Le Debugger",
+        text: "Une application web construite en équipe.",
+      },
+    },
+  },
+  career: {
+    title: "Mon parcours",
+    intro: "3 ans de pratique, dont 2 ans en entreprise dans la finance. Master 2 en cybersécurité en cours.",
+    experienceTitle: "Expérience",
+    educationTitle: "Formation",
+    now: "aujourd'hui",
+    jobs: {
+      makeitLead: {
+        title: "Concepteur-développeur et chef de projet technique",
+        text: "Je conçois les applications, je choisis l'architecture et je dirige l'équipe, jusqu'à la mise en ligne.",
+      },
+      makeitIntern: {
+        title: "Stagiaire, puis chef de projet technique",
+        text: "2 mois de formation intensive et 6 mois de stage. Certificat obtenu avec la mention Très Bien.",
+      },
+    },
+    schools: {
+      master: {
+        title: "Master en Cybersécurité et Cyberdéfense, option Sécurité des applications",
+        text: "M2 en cours",
+      },
+      licence: {
+        title: "Licence en Systèmes Embarqués et Intelligents",
+      },
+    },
+    cv: "Télécharger mon CV (PDF)",
+  },
+  skills: {
+    title: "Mes compétences",
+    intro: "Les outils que j'utilise chaque jour.",
+    groups: {
+      design: "Conception",
+      backend: "Serveur",
+      frontend: "Interface",
+      data: "Bases de données",
+      cloud: "Cloud et mise en ligne",
+      security: "Sécurité",
+      finance: "Finance de marché",
+    },
+  },
   project: {
     title: "Décrivez votre projet",
     intro: "Quelques questions simples, une seule à la fois. Cela prend 2 minutes.",

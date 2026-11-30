@@ -1,0 +1,46 @@
+// Le contenu du portfolio, repris du CV.
+// Ici : les clés, les dates, les lieux et les noms d'outils (identiques en français et en anglais).
+// Les phrases, elles, sont dans les dictionnaires : work.projects.<key>, career.jobs.<key>, etc.
+
+// `kind` : company (en entreprise), team (projet d'équipe) ou personal.
+export const projects = [
+  { key: 'centralAg', kind: 'company', year: '2024 – 2025', tags: [] },
+  {
+    key: 'finance',
+    kind: 'company',
+    tags: ['.NET 8 / 9', 'Azure', 'Docker', 'SignalR', 'Firebase', 'Clerk'],
+  },
+  { key: 'veriTicket', kind: 'personal', tags: [] },
+  { key: 'mediFind', kind: 'personal', tags: [] },
+  { key: 'taches', kind: 'personal', tags: [] },
+  { key: 'debugger', kind: 'team', year: '2023 – 2024', tags: ['PHP', 'Laravel', 'React'] },
+]
+
+// `to: null` veut dire « aujourd'hui ».
+export const jobs = [
+  { key: 'makeitLead', from: '2025', to: null, place: 'MAKEIT, Douala' },
+  { key: 'makeitIntern', from: '2024', to: '2025', place: 'MAKEIT, Douala' },
+]
+
+export const schools = [
+  {
+    key: 'master',
+    from: '2025',
+    to: '2027',
+    place: 'École Nationale Supérieure Polytechnique de Douala (ENSPD)',
+  },
+  { key: 'licence', from: '2022', to: '2025', place: 'Université de Douala' },
+]
+
+export const skillGroups = [
+  { key: 'design', items: ['Clean Architecture', 'MVC', 'CQRS (MediatR)'] },
+  {
+    key: 'backend',
+    items: ['C#', '.NET 8 / 9', 'ASP.NET Core', 'Entity Framework Core', 'Dapper', 'PHP / Laravel', 'SignalR'],
+  },
+  { key: 'frontend', items: ['React', 'Next.js'] },
+  { key: 'data', items: ['SQL Server', 'MySQL', 'Supabase'] },
+  { key: 'cloud', items: ['Microsoft Azure', 'Azure DevOps', 'Docker', 'Git / GitHub', 'Cloudflare', 'Firebase', 'Cloudinary'] },
+  { key: 'security', items: ['AppSec', 'Security by Design', 'Clerk'] },
+  { key: 'finance', items: ['BVMAC', 'COSUMAF'] },
+]
