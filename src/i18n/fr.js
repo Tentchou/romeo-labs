@@ -66,26 +66,36 @@ export const fr = {
     company: "En entreprise",
     personal: "Projet",
     team: "Projet d'équipe",
+    caseNeed: "Le besoin",
+    caseDid: "Ce que j'ai fait",
+    caseResult: "Le résultat",
     projects: {
       centralAg: {
         title: "CENTRAL AG",
-        text: "Un système pour gérer les assemblées générales d'entreprise. Utilisé en conditions réelles lors des assemblées de SOCAPALM et SAFACAM, puis validé officiellement.",
+        need: "Gérer les assemblées générales de grandes entreprises avec un outil fiable, sans erreur, devant les actionnaires.",
+        did: "J'ai tout conçu de bout en bout : l'analyse du besoin, l'architecture, la base de données, le développement et la mise en ligne.",
+        result: "Utilisé en conditions réelles lors des assemblées générales de SOCAPALM et SAFACAM, puis validé officiellement.",
       },
       finance: {
         title: "Applications pour la bourse",
-        text: "Plus de 3 applications pour des sociétés de bourse et de gestion d'actifs : calcul des coupons courus, dividendes, opérations sur le capital.",
+        need: "Des sociétés de bourse et de gestion d'actifs doivent calculer les coupons courus, les dividendes et les opérations sur le capital, sans erreur et en toute sécurité.",
+        did: "J'ai modélisé les données et les règles financières, fixé l'architecture et les règles de sécurité avant le code, puis dirigé l'équipe jusqu'à la mise en ligne.",
+        result: "Plus de 3 applications livrées et maintenues, avec connexion sécurisée, mises à jour en temps réel et notifications.",
       },
       veriTicket: {
         title: "VeriTicket",
-        text: "Gestion d'événements et billetterie, avec contrôle des billets par QR code à l'entrée.",
+        text: "Une billetterie en ligne pour les organisateurs d'événements. Chaque billet porte un QR code signé, contrôlé à l'entrée, pour empêcher la fraude.",
+        alt: "Page d'accueil de VeriTicket : la plateforme de billetterie sécurisée.",
       },
       mediFind: {
         title: "MediFind",
-        text: "Annuaire des pharmacies et des hôpitaux : pharmacies de garde, et recherche d'un médicament près de chez vous.",
+        text: "Relie patients, pharmacies, médecins et grossistes : trouver un médicament en stock près de chez soi, les pharmacies de garde, et les ordonnances en QR code.",
+        alt: "Page d'accueil de MediFind : « La santé, enfin connectée ».",
       },
       taches: {
         title: "Taches",
-        text: "Gestion des tâches en équipe et suivi de projet.",
+        text: "Gestion des tâches en équipe, avec un calendrier et la connexion par Google.",
+        alt: "Écran de connexion de Taches.",
       },
       debugger: {
         title: "Le Debugger",

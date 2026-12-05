@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { en } from './i18n/en.js'
 import { fr } from './i18n/fr.js'
@@ -7,9 +8,16 @@ import { jobs, projects, schools, skillGroups } from './portfolio.js'
 describe('portfolio', () => {
   for (const [lang, t] of [['fr', fr], ['en', en]]) {
     it(`a tous ses textes en ${lang}`, () => {
-      for (const { key, kind } of projects) {
-        expect(t.work.projects[key]?.title).toBeTruthy()
-        expect(t.work.projects[key]?.text).toBeTruthy()
+      for (const { key, kind, caseStudy, image } of projects) {
+        const texts = t.work.projects[key]
+        expect(texts?.title).toBeTruthy()
+        if (caseStudy) {
+          expect(texts.need && texts.did && texts.result).toBeTruthy()
+        } else {
+          expect(texts.text).toBeTruthy()
+        }
+        // Une capture sans description serait muette pour les lecteurs d'écran.
+        if (image) expect(texts.alt).toBeTruthy()
         expect(t.work[kind]).toBeTruthy()
       }
       for (const { key } of jobs) expect(t.career.jobs[key]?.title).toBeTruthy()
@@ -17,6 +25,12 @@ describe('portfolio', () => {
       for (const { key } of skillGroups) expect(t.skills.groups[key]).toBeTruthy()
     })
   }
+
+  it('a toutes ses captures dans public/', () => {
+    for (const { image } of projects) {
+      if (image) expect(existsSync(new URL(`../public/${image}`, import.meta.url))).toBe(true)
+    }
+  })
 
   it("n'a pas de clé en double", () => {
     for (const list of [projects, jobs, schools, skillGroups]) {

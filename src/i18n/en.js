@@ -66,26 +66,36 @@ export const en = {
     company: "In a company",
     personal: "Project",
     team: "Team project",
+    caseNeed: "The need",
+    caseDid: "What I did",
+    caseResult: "The result",
     projects: {
       centralAg: {
         title: "CENTRAL AG",
-        text: "A system to run companies' general meetings. Used live at the SOCAPALM and SAFACAM meetings, then officially approved.",
+        need: "Run the general meetings of large companies with a reliable tool, without errors, in front of shareholders.",
+        did: "I designed it from start to finish: needs analysis, architecture, database, development and deployment.",
+        result: "Used live at the SOCAPALM and SAFACAM general meetings, then officially approved.",
       },
       finance: {
         title: "Stock market applications",
-        text: "More than 3 applications for brokerage and asset management firms: accrued interest, dividends, corporate actions.",
+        need: "Brokerage and asset management firms must calculate accrued interest, dividends and corporate actions, without errors and securely.",
+        did: "I modelled the data and financial rules, set the architecture and security rules before any code, then led the team through to launch.",
+        result: "More than 3 applications delivered and maintained, with secure sign-in, real-time updates and notifications.",
       },
       veriTicket: {
         title: "VeriTicket",
-        text: "Event management and ticketing, with QR code ticket checks at the entrance.",
+        text: "Online ticketing for event organisers. Each ticket carries a signed QR code, checked at the entrance, to prevent fraud.",
+        alt: "VeriTicket home page: the secure ticketing platform.",
       },
       mediFind: {
         title: "MediFind",
-        text: "A directory of pharmacies and hospitals: on-duty pharmacies, and finding a medicine near you.",
+        text: "Connects patients, pharmacies, doctors and wholesalers: find a medicine in stock nearby, on-duty pharmacies, and prescriptions as QR codes.",
+        alt: "MediFind home page: “Health, finally connected”.",
       },
       taches: {
         title: "Taches",
-        text: "Team task management and project tracking.",
+        text: "Team task management, with a calendar and Google sign-in.",
+        alt: "Taches sign-in screen.",
       },
       debugger: {
         title: "Le Debugger",

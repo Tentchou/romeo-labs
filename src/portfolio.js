@@ -3,16 +3,21 @@
 // Les phrases, elles, sont dans les dictionnaires : work.projects.<key>, career.jobs.<key>, etc.
 
 // `kind` : company (en entreprise), team (projet d'équipe) ou personal.
+// `caseStudy` : raconté en trois temps (besoin, travail, résultat), sans capture,
+//   car ces applications appartiennent aux clients. Textes : need, did, result.
+// Sinon : une phrase (text) et, si `image` est donnée, une capture rangée dans public/
+//   avec sa description pour les lecteurs d'écran (alt).
 export const projects = [
-  { key: 'centralAg', kind: 'company', year: '2024 – 2025', tags: [] },
+  { key: 'centralAg', kind: 'company', caseStudy: true, year: '2024 – 2025', tags: [] },
   {
     key: 'finance',
     kind: 'company',
+    caseStudy: true,
     tags: ['.NET 8 / 9', 'Azure', 'Docker', 'SignalR', 'Firebase', 'Clerk'],
   },
-  { key: 'veriTicket', kind: 'personal', tags: [] },
-  { key: 'mediFind', kind: 'personal', tags: [] },
-  { key: 'taches', kind: 'personal', tags: [] },
+  { key: 'mediFind', kind: 'personal', image: 'projets/medifind.jpg', tags: [] },
+  { key: 'veriTicket', kind: 'personal', image: 'projets/veriticket.jpg', tags: [] },
+  { key: 'taches', kind: 'personal', image: 'projets/taches.jpg', tags: [] },
   { key: 'debugger', kind: 'team', year: '2023 – 2024', tags: ['PHP', 'Laravel', 'React'] },
 ]
 
