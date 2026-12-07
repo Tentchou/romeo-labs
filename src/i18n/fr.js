@@ -76,11 +76,17 @@ export const fr = {
         did: "J'ai tout conçu de bout en bout : l'analyse du besoin, l'architecture, la base de données, le développement et la mise en ligne.",
         result: "Utilisé en conditions réelles lors des assemblées générales de SOCAPALM et SAFACAM, puis validé officiellement.",
       },
-      finance: {
-        title: "Applications pour la bourse",
-        need: "Des sociétés de bourse et de gestion d'actifs doivent calculer les coupons courus, les dividendes et les opérations sur le capital, sans erreur et en toute sécurité.",
+      tradeVault: {
+        title: "TRADEVAULT",
+        need: "Les sociétés de bourse doivent calculer les coupons courus, les dividendes et les opérations sur le capital, sans erreur et en toute sécurité.",
         did: "J'ai modélisé les données et les règles financières, fixé l'architecture et les règles de sécurité avant le code, puis dirigé l'équipe jusqu'à la mise en ligne.",
-        result: "Plus de 3 applications livrées et maintenues, avec connexion sécurisée, mises à jour en temps réel et notifications.",
+        result: "Application livrée et maintenue, avec connexion sécurisée, mises à jour en temps réel et notifications.",
+      },
+      koriVault: {
+        title: "KORI-VAULT",
+        need: "KORI Asset Management avait besoin d'un outil sur mesure pour gérer ses actifs.",
+        did: "J'ai conçu l'application : la modélisation des données financières, l'architecture, les règles de sécurité et la mise en ligne.",
+        result: "Une application faite pour la gestion d'actifs de KORI Asset Management.",
       },
       veriTicket: {
         title: "VeriTicket",

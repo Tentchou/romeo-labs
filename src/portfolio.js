@@ -10,11 +10,12 @@
 export const projects = [
   { key: 'centralAg', kind: 'company', caseStudy: true, year: '2024 – 2025', tags: [] },
   {
-    key: 'finance',
+    key: 'tradeVault',
     kind: 'company',
     caseStudy: true,
     tags: ['.NET 8 / 9', 'Azure', 'Docker', 'SignalR', 'Firebase', 'Clerk'],
   },
+  { key: 'koriVault', kind: 'company', caseStudy: true, tags: [] },
   { key: 'mediFind', kind: 'personal', image: 'projets/medifind.jpg', tags: [] },
   { key: 'veriTicket', kind: 'personal', image: 'projets/veriticket.jpg', tags: [] },
   { key: 'taches', kind: 'personal', image: 'projets/taches.jpg', tags: [] },

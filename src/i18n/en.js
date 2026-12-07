@@ -76,11 +76,17 @@ export const en = {
         did: "I designed it from start to finish: needs analysis, architecture, database, development and deployment.",
         result: "Used live at the SOCAPALM and SAFACAM general meetings, then officially approved.",
       },
-      finance: {
-        title: "Stock market applications",
-        need: "Brokerage and asset management firms must calculate accrued interest, dividends and corporate actions, without errors and securely.",
+      tradeVault: {
+        title: "TRADEVAULT",
+        need: "Brokerage firms must calculate accrued interest, dividends and corporate actions, without errors and securely.",
         did: "I modelled the data and financial rules, set the architecture and security rules before any code, then led the team through to launch.",
-        result: "More than 3 applications delivered and maintained, with secure sign-in, real-time updates and notifications.",
+        result: "Application delivered and maintained, with secure sign-in, real-time updates and notifications.",
+      },
+      koriVault: {
+        title: "KORI-VAULT",
+        need: "KORI Asset Management needed a custom tool to manage its assets.",
+        did: "I designed the application: financial data modelling, architecture, security rules and deployment.",
+        result: "An application built for KORI Asset Management's asset management work.",
       },
       veriTicket: {
         title: "VeriTicket",
