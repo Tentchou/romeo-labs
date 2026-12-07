@@ -69,6 +69,16 @@ export const fr = {
     caseNeed: "Le besoin",
     caseDid: "Ce que j'ai fait",
     caseResult: "Le résultat",
+    gallery: {
+      role: "carrousel",
+      label: "Captures de {title}",
+      position: "Image {n} sur {total}",
+      show: "Afficher l'image {n} sur {total}",
+      previous: "Image précédente",
+      next: "Image suivante",
+      pause: "Mettre en pause le défilement des images",
+      play: "Relancer le défilement des images",
+    },
     projects: {
       centralAg: {
         title: "CENTRAL AG",
@@ -88,20 +98,29 @@ export const fr = {
         did: "J'ai conçu l'application : la modélisation des données financières, l'architecture, la gestion des accès avec Keycloak et la mise en ligne.",
         result: "Un seul outil pour les opérations de gestion d'actifs de KORI Asset Management, avec des accès sécurisés selon le rôle de chacun.",
       },
+      cemacBourse: {
+        title: "CEMAC Bourse Calc",
+        text: "Un site gratuit et éducatif pour comprendre ce que rapporte un titre coté à la BVMAC : coupon couru, rendement, échéancier et frais. Les calculs sont vérifiés : coupon couru identique à la BVMAC pour 33 obligations sur 33.",
+        alts: [
+          "Accueil de CEMAC Bourse Calc : la recherche d'un titre et un aperçu du calcul.",
+          "Carte des 6 pays de la CEMAC, avec le nombre de titres de chaque pays.",
+          "Liste des titres cotés, avec l'émetteur, le type et le pays.",
+        ],
+      },
       veriTicket: {
         title: "VeriTicket",
         text: "Une billetterie en ligne pour les organisateurs d'événements. Chaque billet porte un QR code signé, contrôlé à l'entrée, pour empêcher la fraude.",
-        alt: "Page d'accueil de VeriTicket : la plateforme de billetterie sécurisée.",
+        alts: ["Page d'accueil de VeriTicket : la plateforme de billetterie sécurisée."],
       },
       mediFind: {
         title: "MediFind",
         text: "Relie patients, pharmacies, médecins et grossistes : trouver un médicament en stock près de chez soi, les pharmacies de garde, et les ordonnances en QR code.",
-        alt: "Page d'accueil de MediFind : « La santé, enfin connectée ».",
+        alts: ["Page d'accueil de MediFind : « La santé, enfin connectée »."],
       },
       taches: {
         title: "Taches",
         text: "Gestion des tâches en équipe, avec un calendrier et la connexion par Google.",
-        alt: "Écran de connexion de Taches.",
+        alts: ["Écran de connexion de Taches."],
       },
       debugger: {
         title: "Le Debugger",
@@ -267,6 +286,40 @@ export const fr = {
       city: "Ville",
       message: "Message",
       emailSubject: "Nouveau projet : {name}",
+    },
+  },
+  faq: {
+    title: "Questions fréquentes",
+    intro: "Les réponses aux questions qu'on me pose le plus souvent.",
+    items: {
+      price: {
+        q: "Combien coûte une application ?",
+        a: "Le prix dépend de ce dont vous avez besoin. Décrivez votre projet en 2 minutes : je vous réponds avec un prix clair, avant de commencer.",
+      },
+      time: {
+        q: "Combien de temps faut-il ?",
+        a: "Cela dépend de la taille du projet. Nous fixons le délai ensemble, avant de commencer.",
+      },
+      beginner: {
+        q: "Je ne connais rien à l'informatique. Est-ce un problème ?",
+        a: "Non. Vous m'expliquez votre besoin avec vos mots, je m'occupe de la technique. Je vous explique chaque étape simplement.",
+      },
+      idea: {
+        q: "Je n'ai qu'une idée, pas de document. Est-ce suffisant ?",
+        a: "Oui. Une idée suffit pour commencer. Nous la précisons ensemble.",
+      },
+      security: {
+        q: "Mes données seront-elles protégées ?",
+        a: "Oui. La sécurité est ma spécialité : je la prévois dès le départ, pas à la fin.",
+      },
+      after: {
+        q: "Et après la mise en ligne ?",
+        a: "Je peux assurer le suivi : corrections, mises à jour et nouvelles fonctions. Nous en parlons ensemble.",
+      },
+      remote: {
+        q: "Travaillez-vous en dehors de Douala ?",
+        a: "Oui. Je travaille à distance, par WhatsApp, par e-mail ou en appel vidéo.",
+      },
     },
   },
   channels: {

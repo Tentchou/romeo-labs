@@ -69,6 +69,16 @@ export const en = {
     caseNeed: "The need",
     caseDid: "What I did",
     caseResult: "The result",
+    gallery: {
+      role: "carousel",
+      label: "Screenshots of {title}",
+      position: "Image {n} of {total}",
+      show: "Show image {n} of {total}",
+      previous: "Previous image",
+      next: "Next image",
+      pause: "Pause the slideshow",
+      play: "Resume the slideshow",
+    },
     projects: {
       centralAg: {
         title: "CENTRAL AG",
@@ -88,20 +98,29 @@ export const en = {
         did: "I designed the application: financial data modelling, architecture, access management with Keycloak and deployment.",
         result: "A single tool for KORI Asset Management's asset management operations, with secure access based on each person's role.",
       },
+      cemacBourse: {
+        title: "CEMAC Bourse Calc",
+        text: "A free, educational website to understand what a security listed on the BVMAC really earns: accrued interest, yield, payment schedule and fees. The calculations are checked: accrued interest matches the BVMAC for 33 bonds out of 33.",
+        alts: [
+          "CEMAC Bourse Calc home page: searching for a security and a preview of the calculation.",
+          "Map of the 6 CEMAC countries, with the number of securities in each country.",
+          "List of listed securities, with the issuer, the type and the country.",
+        ],
+      },
       veriTicket: {
         title: "VeriTicket",
         text: "Online ticketing for event organisers. Each ticket carries a signed QR code, checked at the entrance, to prevent fraud.",
-        alt: "VeriTicket home page: the secure ticketing platform.",
+        alts: ["VeriTicket home page: the secure ticketing platform."],
       },
       mediFind: {
         title: "MediFind",
         text: "Connects patients, pharmacies, doctors and wholesalers: find a medicine in stock nearby, on-duty pharmacies, and prescriptions as QR codes.",
-        alt: "MediFind home page: “Health, finally connected”.",
+        alts: ["MediFind home page: “Health, finally connected”."],
       },
       taches: {
         title: "Taches",
         text: "Team task management, with a calendar and Google sign-in.",
-        alt: "Taches sign-in screen.",
+        alts: ["Taches sign-in screen."],
       },
       debugger: {
         title: "Le Debugger",
@@ -265,6 +284,40 @@ export const en = {
       city: "City",
       message: "Message",
       emailSubject: "New project: {name}",
+    },
+  },
+  faq: {
+    title: "Frequently asked questions",
+    intro: "Answers to the questions I'm asked most often.",
+    items: {
+      price: {
+        q: "How much does an app cost?",
+        a: "The price depends on what you need. Describe your project in 2 minutes and I'll reply with a clear price, before we start.",
+      },
+      time: {
+        q: "How long does it take?",
+        a: "It depends on the size of the project. We agree on the deadline together, before we start.",
+      },
+      beginner: {
+        q: "I know nothing about computers. Is that a problem?",
+        a: "No. You explain your need in your own words, and I take care of the technical side. I explain every step simply.",
+      },
+      idea: {
+        q: "I only have an idea, no document. Is that enough?",
+        a: "Yes. An idea is enough to start. We refine it together.",
+      },
+      security: {
+        q: "Will my data be protected?",
+        a: "Yes. Security is my speciality: I plan it from the start, not at the end.",
+      },
+      after: {
+        q: "What happens after launch?",
+        a: "I can handle the follow-up: fixes, updates and new features. We discuss it together.",
+      },
+      remote: {
+        q: "Do you work outside Douala?",
+        a: "Yes. I work remotely, by WhatsApp, email or video call.",
+      },
     },
   },
   channels: {

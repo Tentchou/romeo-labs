@@ -1,5 +1,6 @@
 import { useT } from '../i18n/LanguageProvider.jsx'
 import { projects } from '../portfolio.js'
+import { Gallery } from './Gallery.jsx'
 import { Section } from './Section.jsx'
 
 // Au-dessus du titre : le contexte (en entreprise, en équipe…) et l'année.
@@ -49,24 +50,14 @@ function CaseStudy({ project }) {
   )
 }
 
-// Un projet à moi : la capture (s'il y en a une), puis le titre et une phrase.
+// Un projet à moi : les captures (s'il y en a), puis le titre et une phrase.
 function Project({ project }) {
   const { t } = useT()
   const texts = t.work.projects[project.key]
 
   return (
     <li className="border-t border-ink pt-5">
-      {project.image && (
-        <img
-          src={`${import.meta.env.BASE_URL}${project.image}`}
-          alt={texts.alt}
-          width="1200"
-          height="675"
-          loading="lazy"
-          decoding="async"
-          className="mb-5 aspect-video w-full rounded-card border border-line object-cover object-top"
-        />
-      )}
+      {project.images && <Gallery images={project.images} alts={texts.alts} title={texts.title} />}
       <Meta kind={project.kind} year={project.year} />
       <h3 className="mt-3 font-display text-2xl leading-tight font-bold tracking-tight">
         {texts.title}

@@ -8,7 +8,7 @@ import { jobs, projects, schools, skillGroups } from './portfolio.js'
 describe('portfolio', () => {
   for (const [lang, t] of [['fr', fr], ['en', en]]) {
     it(`a tous ses textes en ${lang}`, () => {
-      for (const { key, kind, caseStudy, image } of projects) {
+      for (const { key, kind, caseStudy, images } of projects) {
         const texts = t.work.projects[key]
         expect(texts?.title).toBeTruthy()
         if (caseStudy) {
@@ -17,7 +17,10 @@ describe('portfolio', () => {
           expect(texts.text).toBeTruthy()
         }
         // Une capture sans description serait muette pour les lecteurs d'écran.
-        if (image) expect(texts.alt).toBeTruthy()
+        if (images) {
+          expect(texts.alts).toHaveLength(images.length)
+          for (const alt of texts.alts) expect(alt).toBeTruthy()
+        }
         expect(t.work[kind]).toBeTruthy()
       }
       for (const { key } of jobs) expect(t.career.jobs[key]?.title).toBeTruthy()
@@ -27,8 +30,10 @@ describe('portfolio', () => {
   }
 
   it('a toutes ses captures dans public/', () => {
-    for (const { image } of projects) {
-      if (image) expect(existsSync(new URL(`../public/${image}`, import.meta.url))).toBe(true)
+    for (const { images = [] } of projects) {
+      for (const image of images) {
+        expect(existsSync(new URL(`../public/${image}`, import.meta.url))).toBe(true)
+      }
     }
   })
 

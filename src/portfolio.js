@@ -5,8 +5,9 @@
 // `kind` : company (en entreprise), team (projet d'équipe) ou personal.
 // `caseStudy` : raconté en trois temps (besoin, travail, résultat), sans capture,
 //   car ces applications appartiennent aux clients. Textes : need, did, result.
-// Sinon : une phrase (text) et, si `image` est donnée, une capture rangée dans public/
-//   avec sa description pour les lecteurs d'écran (alt).
+// Sinon : une phrase (text) et, si `images` est donnée, des captures rangées dans public/,
+//   chacune avec sa description pour les lecteurs d'écran (alts, dans le même ordre).
+//   Plusieurs captures défilent dans une galerie.
 export const projects = [
   { key: 'centralAg', kind: 'company', caseStudy: true, year: '2024 – 2025', tags: [] },
   {
@@ -21,9 +22,15 @@ export const projects = [
     caseStudy: true,
     tags: ['.NET Core', 'React', 'Keycloak', 'PostgreSQL'],
   },
-  { key: 'mediFind', kind: 'personal', image: 'projets/medifind.jpg', tags: [] },
-  { key: 'veriTicket', kind: 'personal', image: 'projets/veriticket.jpg', tags: [] },
-  { key: 'taches', kind: 'personal', image: 'projets/taches.jpg', tags: [] },
+  {
+    key: 'cemacBourse',
+    kind: 'personal',
+    images: ['projets/cemac-accueil.jpg', 'projets/cemac-carte.jpg', 'projets/cemac-titres.jpg'],
+    tags: ['.NET 10', 'React', 'PostgreSQL', 'Cloudflare'],
+  },
+  { key: 'mediFind', kind: 'personal', images: ['projets/medifind.jpg'], tags: [] },
+  { key: 'veriTicket', kind: 'personal', images: ['projets/veriticket.jpg'], tags: [] },
+  { key: 'taches', kind: 'personal', images: ['projets/taches.jpg'], tags: [] },
   { key: 'debugger', kind: 'team', year: '2023 – 2024', tags: ['PHP', 'Laravel', 'React'] },
 ]
 

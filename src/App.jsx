@@ -1,6 +1,7 @@
 import { Career } from './components/Career.jsx'
 import { Channels } from './components/Channels.jsx'
 import { Contact } from './components/Contact.jsx'
+import { Faq } from './components/Faq.jsx'
 import { Footer } from './components/Footer.jsx'
 import { Header } from './components/Header.jsx'
 import { Hero } from './components/Hero.jsx'
@@ -35,6 +36,7 @@ export default function App() {
         <Section id="projet" title={t.project.title} intro={t.project.intro}>
           <ProjectWizard />
         </Section>
+        <Faq />
         <Channels />
         <Contact />
       </main>
