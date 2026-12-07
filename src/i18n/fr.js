@@ -84,9 +84,9 @@ export const fr = {
       },
       koriVault: {
         title: "KORI-VAULT",
-        need: "KORI Asset Management avait besoin d'un outil sur mesure pour gérer ses actifs.",
-        did: "J'ai conçu l'application : la modélisation des données financières, l'architecture, les règles de sécurité et la mise en ligne.",
-        result: "Une application faite pour la gestion d'actifs de KORI Asset Management.",
+        need: "KORI Asset Management avait besoin d'un outil sur mesure pour gérer la partie opérationnelle de son activité de gestion d'actifs.",
+        did: "J'ai conçu l'application : la modélisation des données financières, l'architecture, la gestion des accès avec Keycloak et la mise en ligne.",
+        result: "Un seul outil pour les opérations de gestion d'actifs de KORI Asset Management, avec des accès sécurisés selon le rôle de chacun.",
       },
       veriTicket: {
         title: "VeriTicket",

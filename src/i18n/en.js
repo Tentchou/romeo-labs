@@ -84,9 +84,9 @@ export const en = {
       },
       koriVault: {
         title: "KORI-VAULT",
-        need: "KORI Asset Management needed a custom tool to manage its assets.",
-        did: "I designed the application: financial data modelling, architecture, security rules and deployment.",
-        result: "An application built for KORI Asset Management's asset management work.",
+        need: "KORI Asset Management needed a custom tool to run the operational side of its asset management business.",
+        did: "I designed the application: financial data modelling, architecture, access management with Keycloak and deployment.",
+        result: "A single tool for KORI Asset Management's asset management operations, with secure access based on each person's role.",
       },
       veriTicket: {
         title: "VeriTicket",
