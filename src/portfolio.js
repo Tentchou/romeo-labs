@@ -33,7 +33,7 @@ export const projects = [
   { key: 'mediFind', kind: 'personal', images: ['projets/medifind.jpg'], tags: [] },
   { key: 'veriTicket', kind: 'personal', images: ['projets/veriticket.jpg'], tags: [] },
   { key: 'taches', kind: 'personal', images: ['projets/taches.jpg'], tags: [] },
-  { key: 'debugger', kind: 'team', year: '2023 – 2024', tags: ['PHP', 'Laravel', 'MySQL', 'React'] },
+  { key: 'debugger', kind: 'team', year: '2023 – 2024', tags: ['PHP', 'Laravel', 'MySQL'] },
 ]
 
 // `to: null` veut dire « aujourd'hui ». Si `from` et `to` sont égaux, une seule année s'affiche.

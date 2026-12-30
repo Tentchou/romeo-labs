@@ -126,7 +126,7 @@ export const fr = {
       },
       debugger: {
         title: "Le Debugger",
-        text: "Une application mobile construite en équipe, pendant ma formation chez Leader Académique.",
+        text: "Une application mobile construite en équipe, pendant ma formation chez Leader Académique. J'ai travaillé sur la partie serveur.",
       },
     },
   },
