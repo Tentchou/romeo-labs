@@ -3,7 +3,7 @@ import { config } from '../config.js'
 import { useT } from '../i18n/LanguageProvider.jsx'
 import { whatsappLink } from '../links.js'
 import { Button } from './Button.jsx'
-import { LogoStage } from './LogoStage.jsx'
+import { Portrait, PortraitSmall } from './Portrait.jsx'
 
 // L'accueil : aligné à gauche, les éléments entrent l'un après l'autre.
 export function Hero() {
@@ -13,6 +13,7 @@ export function Hero() {
     <section aria-labelledby="accueil-titre" className="py-16 sm:py-28">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-12 px-4 sm:px-6">
         <div className="max-w-3xl">
+          <PortraitSmall />
           <p className="rise flex items-center gap-3 font-mono text-base font-medium text-ink-soft">
             <span aria-hidden="true" className="size-2.5 shrink-0 rounded-[3px] bg-accent" />
             {t.hero.eyebrow}
@@ -48,7 +49,7 @@ export function Hero() {
             </Button>
           </div>
         </div>
-        <LogoStage />
+        <Portrait />
       </div>
     </section>
   )

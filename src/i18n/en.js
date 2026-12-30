@@ -21,6 +21,7 @@ export const en = {
       "I'm Romeo. I build your web and mobile apps, and I keep them secure. Describe your project in 2 minutes and I'll reply on WhatsApp.",
     start: "Start my project",
     whatsapp: "Contact me on WhatsApp",
+    photoAlt: "Romeo, Fullstack developer",
   },
   services: {
     title: "What I do for you",
