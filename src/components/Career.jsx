@@ -20,7 +20,7 @@ function Timeline({ heading, items, texts, now }) {
             className="grid gap-x-6 gap-y-1 border-t border-line py-5 sm:grid-cols-[11rem_1fr]"
           >
             <p className="font-mono text-base font-medium text-accent-text">
-              {from} – {to ?? now}
+              {from === to ? from : `${from} – ${to ?? now}`}
             </p>
             <div>
               <p className="text-lg leading-snug font-semibold">{texts[key].title}</p>

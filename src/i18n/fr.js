@@ -70,6 +70,7 @@ export const fr = {
     caseNeed: "Le besoin",
     caseDid: "Ce que j'ai fait",
     caseResult: "Le résultat",
+    visit: "Voir le site",
     gallery: {
       role: "carrousel",
       label: "Captures de {title}",
@@ -89,19 +90,19 @@ export const fr = {
       },
       tradeVault: {
         title: "TRADEVAULT",
-        need: "Les sociétés de bourse doivent calculer les coupons courus, les dividendes et les opérations sur le capital, sans erreur et en toute sécurité.",
-        did: "J'ai modélisé les données et les règles financières, fixé l'architecture et les règles de sécurité avant le code, puis dirigé l'équipe jusqu'à la mise en ligne.",
-        result: "Application livrée et maintenue, avec connexion sécurisée, mises à jour en temps réel et notifications.",
+        need: "Les sociétés de bourse doivent gérer les ordres, les titres, les coupons, les dividendes et la facturation, sans erreur et selon les règles de la BVMAC et de la COSUMAF.",
+        did: "J'ai conçu et piloté une plateforme qui sert plusieurs sociétés à la fois. J'ai traduit la réglementation en règles de calcul : frais BVMAC et COSUMAF, TVA, coupon couru, dates de règlement.",
+        result: "Plateforme livrée, avec un simulateur de placement et les documents officiels (avis d'opéré, relevés, factures). Validation à quatre yeux, journal d'audit complet et plus de 1 600 tests automatisés.",
       },
       koriVault: {
         title: "KORI-VAULT",
         need: "KORI Asset Management avait besoin d'un outil sur mesure pour gérer la partie opérationnelle de son activité de gestion d'actifs.",
-        did: "J'ai conçu l'application : la modélisation des données financières, l'architecture, la gestion des accès avec Keycloak et la mise en ligne.",
-        result: "Un seul outil pour les opérations de gestion d'actifs de KORI Asset Management, avec des accès sécurisés selon le rôle de chacun.",
+        did: "J'ai conçu l'application : la modélisation des données financières, l'architecture et la gestion des accès avec Keycloak. J'ai rédigé le dossier d'architecture technique, puis déployé l'outil sur le serveur du client avec Docker.",
+        result: "Un seul outil pour les opérations de gestion d'actifs de KORI Asset Management, avec des accès selon le rôle de chacun. 334 tests automatisés validés.",
       },
       cemacBourse: {
         title: "CEMAC Bourse Calc",
-        text: "Un site gratuit et éducatif pour comprendre ce que rapporte un titre coté à la BVMAC : coupon couru, rendement, échéancier et frais. Les calculs sont vérifiés : coupon couru identique à la BVMAC pour 33 obligations sur 33.",
+        text: "Un site gratuit, éducatif et open source pour comprendre ce que rapporte un titre coté à la BVMAC : coupon couru, rendement, échéancier et frais. Les calculs sont vérifiés : coupon couru identique à la BVMAC pour 33 obligations sur 33.",
         alts: [
           "Accueil de CEMAC Bourse Calc : la recherche d'un titre et un aperçu du calcul.",
           "Carte des 6 pays de la CEMAC, avec le nombre de titres de chaque pays.",
@@ -125,7 +126,7 @@ export const fr = {
       },
       debugger: {
         title: "Le Debugger",
-        text: "Une application web construite en équipe.",
+        text: "Une application mobile construite en équipe, pendant ma formation chez Leader Académique.",
       },
     },
   },
@@ -138,7 +139,7 @@ export const fr = {
     jobs: {
       makeitLead: {
         title: "Concepteur-développeur et chef de projet technique",
-        text: "Je conçois les applications, je choisis l'architecture et je dirige l'équipe, jusqu'à la mise en ligne.",
+        text: "Je conçois les applications, je choisis l'architecture, je dirige l'équipe et je relis le code, jusqu'à la mise en production sur Microsoft Azure.",
       },
       makeitIntern: {
         title: "Stagiaire, puis chef de projet technique",
@@ -153,6 +154,9 @@ export const fr = {
       licence: {
         title: "Licence en Systèmes Embarqués et Intelligents",
       },
+      bac: {
+        title: "Baccalauréat",
+      },
     },
     cv: "Télécharger mon CV (PDF)",
   },
@@ -165,6 +169,8 @@ export const fr = {
       frontend: "Interface",
       data: "Bases de données",
       cloud: "Cloud et mise en ligne",
+      systems: "Systèmes",
+      ai: "Outils d'IA",
       security: "Sécurité",
       finance: "Finance de marché",
     },

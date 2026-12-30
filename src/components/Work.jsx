@@ -1,3 +1,4 @@
+import { ArrowUpRight } from 'lucide-react'
 import { useT } from '../i18n/LanguageProvider.jsx'
 import { projects } from '../portfolio.js'
 import { Gallery } from './Gallery.jsx'
@@ -64,6 +65,18 @@ function Project({ project }) {
       </h3>
       <p className="mt-2 text-ink-soft">{texts.text}</p>
       <Tags tags={project.tags} />
+      {project.url && (
+        <a
+          href={project.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 inline-flex min-h-11 items-center gap-1.5 font-semibold text-accent-text underline-offset-4 hover:underline"
+        >
+          {t.work.visit}
+          <ArrowUpRight aria-hidden="true" className="size-5" />
+          <span className="sr-only">{t.common.newTab}</span>
+        </a>
+      )}
     </li>
   )
 }

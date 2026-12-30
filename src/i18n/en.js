@@ -70,6 +70,7 @@ export const en = {
     caseNeed: "The need",
     caseDid: "What I did",
     caseResult: "The result",
+    visit: "Visit the site",
     gallery: {
       role: "carousel",
       label: "Screenshots of {title}",
@@ -89,19 +90,19 @@ export const en = {
       },
       tradeVault: {
         title: "TRADEVAULT",
-        need: "Brokerage firms must calculate accrued interest, dividends and corporate actions, without errors and securely.",
-        did: "I modelled the data and financial rules, set the architecture and security rules before any code, then led the team through to launch.",
-        result: "Application delivered and maintained, with secure sign-in, real-time updates and notifications.",
+        need: "Brokerage firms must manage orders, securities, coupons, dividends and invoicing, without errors and following BVMAC and COSUMAF rules.",
+        did: "I designed and led a platform that serves several firms at once. I turned the regulations into calculation rules: BVMAC and COSUMAF fees, VAT, accrued interest, settlement dates.",
+        result: "Platform delivered, with an investment simulator and the official documents (trade confirmations, statements, invoices). Four-eyes approval, a full audit log and more than 1,600 automated tests.",
       },
       koriVault: {
         title: "KORI-VAULT",
         need: "KORI Asset Management needed a custom tool to run the operational side of its asset management business.",
-        did: "I designed the application: financial data modelling, architecture, access management with Keycloak and deployment.",
-        result: "A single tool for KORI Asset Management's asset management operations, with secure access based on each person's role.",
+        did: "I designed the application: financial data modelling, architecture and access management with Keycloak. I wrote the technical architecture file, then deployed the tool on the client's server with Docker.",
+        result: "A single tool for KORI Asset Management's asset management operations, with access based on each person's role. 334 automated tests passed.",
       },
       cemacBourse: {
         title: "CEMAC Bourse Calc",
-        text: "A free, educational website to understand what a security listed on the BVMAC really earns: accrued interest, yield, payment schedule and fees. The calculations are checked: accrued interest matches the BVMAC for 33 bonds out of 33.",
+        text: "A free, educational, open-source website to understand what a security listed on the BVMAC really earns: accrued interest, yield, payment schedule and fees. The calculations are checked: accrued interest matches the BVMAC for 33 bonds out of 33.",
         alts: [
           "CEMAC Bourse Calc home page: searching for a security and a preview of the calculation.",
           "Map of the 6 CEMAC countries, with the number of securities in each country.",
@@ -125,7 +126,7 @@ export const en = {
       },
       debugger: {
         title: "Le Debugger",
-        text: "A web application built as a team.",
+        text: "A mobile app built as a team, during my training at Leader Académique.",
       },
     },
   },
@@ -138,7 +139,7 @@ export const en = {
     jobs: {
       makeitLead: {
         title: "Software designer-developer and technical project lead",
-        text: "I design the applications, choose the architecture and lead the team, all the way to launch.",
+        text: "I design the applications, choose the architecture, lead the team and review the code, all the way to production on Microsoft Azure.",
       },
       makeitIntern: {
         title: "Intern, then technical project lead",
@@ -153,6 +154,9 @@ export const en = {
       licence: {
         title: "Bachelor's in Embedded and Intelligent Systems",
       },
+      bac: {
+        title: "Baccalaureate",
+      },
     },
     cv: "Download my CV (PDF, in French)",
   },
@@ -165,6 +169,8 @@ export const en = {
       frontend: "Interface",
       data: "Databases",
       cloud: "Cloud and deployment",
+      systems: "Systems",
+      ai: "AI tools",
       security: "Security",
       finance: "Capital markets",
     },
